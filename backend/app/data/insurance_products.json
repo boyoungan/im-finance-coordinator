@@ -1,0 +1,79 @@
+{
+  "affiliate": "iM Life Insurance",
+  "affiliate_kr": "iM라이프생명",
+  "products": [
+    {
+      "id": "life-001",
+      "category": "whole_life",
+      "name": "iM 종신보험",
+      "name_kr": "iM 종신보험",
+      "description": "가장의 유고 시 가족 생활비 보장",
+      "min_age": 20,
+      "max_age": 60,
+      "monthly_premium_example": 150000,
+      "coverage_amount": 100000000,
+      "payment_period_years": 20,
+      "features": ["사망보험금 1억", "재해사망 추가보장", "납입면제 특약"],
+      "target_life_stage": ["marriage", "home_purchase"],
+      "risk_level": "very_low"
+    },
+    {
+      "id": "life-002",
+      "category": "pension",
+      "name": "iM 연금보험",
+      "name_kr": "iM 연금보험",
+      "description": "노후 생활자금 준비를 위한 연금보험",
+      "min_age": 20,
+      "max_age": 55,
+      "monthly_premium_example": 300000,
+      "expected_pension_monthly": 800000,
+      "payment_period_years": 20,
+      "pension_start_age": 60,
+      "features": ["비과세 혜택 (10년 이상 유지)", "확정/종신 연금 선택", "공시이율 연동"],
+      "target_life_stage": ["retirement"],
+      "risk_level": "very_low"
+    },
+    {
+      "id": "life-003",
+      "category": "health",
+      "name": "iM 건강보험",
+      "name_kr": "iM 건강보험",
+      "description": "질병, 수술, 입원비를 종합 보장",
+      "min_age": 0,
+      "max_age": 65,
+      "monthly_premium_example": 80000,
+      "features": ["3대 질병 진단금", "수술비 보장", "입원 일당", "통원치료비"],
+      "target_life_stage": ["career_start", "marriage", "retirement"],
+      "risk_level": "very_low"
+    },
+    {
+      "id": "life-004",
+      "category": "child",
+      "name": "iM 자녀보험",
+      "name_kr": "iM 자녀보험",
+      "description": "자녀의 성장기 질병/상해 종합보장",
+      "min_age": 0,
+      "max_age": 17,
+      "insured_age": "0~17세 자녀",
+      "monthly_premium_example": 50000,
+      "features": ["태아 가입 가능", "선천이상 보장", "소아 질병 특약", "학교생활 상해"],
+      "target_life_stage": ["marriage", "home_purchase"],
+      "risk_level": "very_low"
+    },
+    {
+      "id": "life-005",
+      "category": "variable_pension",
+      "name": "iM 변액연금보험",
+      "name_kr": "iM 변액연금보험",
+      "description": "펀드 투자를 통한 수익 추구형 연금",
+      "min_age": 20,
+      "max_age": 55,
+      "monthly_premium_example": 500000,
+      "expected_return_rate": 5.5,
+      "payment_period_years": 15,
+      "features": ["최저보증 (GMAB)", "펀드 변경 가능", "비과세 혜택"],
+      "target_life_stage": ["home_purchase", "retirement"],
+      "risk_level": "medium"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "affiliate": "iM Capital",
+  "affiliate_kr": "iM캐피탈",
+  "products": [
+    {
+      "id": "cap-001",
+      "category": "auto_lease",
+      "name": "iM 오토리스",
+      "name_kr": "iM 오토리스",
+      "description": "신차 리스 (운용/금융 리스)",
+      "min_age": 20,
+      "max_age": null,
+      "interest_rate_min": 4.5,
+      "interest_rate_max": 6.5,
+      "max_duration_months": 60,
+      "down_payment_rate": 30,
+      "features": ["운용리스: 비용처리 가능", "금융리스: 소유권 취득", "잔존가치 설정", "정비 패키지 포함 옵션"],
+      "target_life_stage": ["career_start", "marriage"],
+      "risk_level": "low"
+    },
+    {
+      "id": "cap-002",
+      "category": "auto_installment",
+      "name": "iM 오토할부",
+      "name_kr": "iM 오토할부",
+      "description": "자동차 구매 할부금융",
+      "min_age": 20,
+      "max_age": null,
+      "interest_rate_min": 5.0,
+      "interest_rate_max": 8.0,
+      "max_duration_months": 72,
+      "down_payment_rate": 20,
+      "features": ["즉시 소유권 취득", "중도상환 가능", "유예기간 설정"],
+      "target_life_stage": ["career_start", "marriage", "home_purchase"],
+      "risk_level": "low"
+    },
+    {
+      "id": "cap-003",
+      "category": "personal_loan",
+      "name": "iM캐피탈 개인신용대출",
+      "name_kr": "iM캐피탈 개인신용대출",
+      "description": "캐피탈사 개인 신용대출",
+      "min_age": 20,
+      "max_age": null,
+      "interest_rate_min": 8.0,
+      "interest_rate_max": 15.0,
+      "max_amount": 50000000,
+      "max_duration_months": 48,
+      "features": ["빠른 심사", "무방문 비대면", "은행 대출 부적격자 이용 가능"],
+      "target_life_stage": ["career_start"],
+      "risk_level": "medium"
+    }
+  ]
+}

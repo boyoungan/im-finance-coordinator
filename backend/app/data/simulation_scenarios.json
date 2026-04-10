@@ -1,0 +1,322 @@
+{
+  "scenarios": [
+    {
+      "persona_id": "young_professional",
+      "persona_name": "사회초년생 김신입",
+      "persona_summary": "26세, 연봉 3500만원, 저축 300만원, 첫 직장 1년차",
+      "profile": {
+        "age": 26,
+        "annual_income": 35000000,
+        "monthly_take_home": 2500000,
+        "current_assets": 3000000,
+        "current_debt": 0,
+        "family_status": "single",
+        "life_stage": "career_start",
+        "goal": "5년 안에 결혼자금 마련"
+      },
+      "branches": [
+        {
+          "scenario_id": "A",
+          "label": "현재 유지 (월 50만원 적금만)",
+          "description": "별도 재무설계 없이 현재 적금만 유지",
+          "monthly_savings": 500000,
+          "monthly_investment": 0,
+          "monthly_insurance": 0,
+          "monthly_loan_payment": 0,
+          "loan_balance": 0,
+          "property_value": 0,
+          "recommended_products": [],
+          "assumptions": {
+            "investment_return": 0.035,
+            "inflation": 0.02,
+            "property_growth": 0.03,
+            "salary_growth": 0.04
+          },
+          "projection": [
+            {"year": 1, "assets": 9200000, "debt": 0, "net_worth": 9200000},
+            {"year": 2, "assets": 15700000, "debt": 0, "net_worth": 15700000},
+            {"year": 3, "assets": 22500000, "debt": 0, "net_worth": 22500000},
+            {"year": 5, "assets": 36800000, "debt": 0, "net_worth": 36800000},
+            {"year": 10, "assets": 78000000, "debt": 0, "net_worth": 78000000}
+          ]
+        },
+        {
+          "scenario_id": "B",
+          "label": "금동이 추천 포트폴리오",
+          "description": "청년도약적금 + 연금저축 + TDF + 건강보험 조합",
+          "monthly_savings": 800000,
+          "monthly_investment": 400000,
+          "monthly_insurance": 50000,
+          "monthly_loan_payment": 0,
+          "loan_balance": 0,
+          "property_value": 0,
+          "recommended_products": [
+            {"id": "bank-001", "name": "iM 청년도약적금", "monthly": 500000},
+            {"id": "bank-002", "name": "iM 자유적금", "monthly": 300000},
+            {"id": "sec-004", "name": "iM 연금저축펀드", "monthly": 250000},
+            {"id": "sec-006", "name": "iM TDF 2045", "monthly": 150000},
+            {"id": "life-003", "name": "iM 건강보험", "monthly": 50000}
+          ],
+          "assumptions": {
+            "investment_return": 0.055,
+            "inflation": 0.02,
+            "property_growth": 0.03,
+            "salary_growth": 0.04,
+            "tax_benefit_annual": 495000
+          },
+          "projection": [
+            {"year": 1, "assets": 18500000, "debt": 0, "net_worth": 18500000},
+            {"year": 2, "assets": 35200000, "debt": 0, "net_worth": 35200000},
+            {"year": 3, "assets": 53100000, "debt": 0, "net_worth": 53100000},
+            {"year": 5, "assets": 92500000, "debt": 0, "net_worth": 92500000},
+            {"year": 10, "assets": 215000000, "debt": 0, "net_worth": 215000000}
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "newlywed",
+      "persona_name": "결혼준비 이결혼",
+      "persona_summary": "33세, 연봉 5000만원, 저축 8000만원, 배우자 연봉 4000만원, 2년 내 5억 아파트 매수 목표",
+      "profile": {
+        "age": 33,
+        "annual_income": 50000000,
+        "spouse_annual_income": 40000000,
+        "monthly_take_home": 3800000,
+        "spouse_monthly_take_home": 3000000,
+        "current_assets": 80000000,
+        "current_debt": 0,
+        "family_status": "engaged",
+        "life_stage": "marriage",
+        "goal": "2년 내 5억 아파트 매수"
+      },
+      "branches": [
+        {
+          "scenario_id": "A",
+          "label": "2년 후 매수 (주담대 3.5억)",
+          "description": "2년 뒤 5억 아파트 매수, LTV 70% 주담대 활용",
+          "monthly_savings": 500000,
+          "monthly_investment": 250000,
+          "monthly_insurance": 200000,
+          "monthly_loan_payment": 1640000,
+          "loan_balance": 350000000,
+          "property_value": 500000000,
+          "recommended_products": [
+            {"id": "bank-004", "name": "iM 주택담보대출", "monthly": 1640000, "detail": "3.5억, 고정 3.8%, 30년"},
+            {"id": "life-001", "name": "iM 종신보험", "monthly": 150000, "detail": "사망보험금 1억"},
+            {"id": "life-004", "name": "iM 자녀보험", "monthly": 50000, "detail": "출산 대비 태아가입"},
+            {"id": "sec-005", "name": "iM IRP", "monthly": 250000, "detail": "세액공제 활용"}
+          ],
+          "assumptions": {
+            "investment_return": 0.045,
+            "inflation": 0.02,
+            "property_growth": 0.03,
+            "salary_growth": 0.035,
+            "mortgage_rate": 0.038,
+            "purchase_year": 2
+          },
+          "projection": [
+            {"year": 1, "assets": 115000000, "debt": 0, "net_worth": 115000000},
+            {"year": 2, "assets": 152000000, "debt": 350000000, "property": 500000000, "net_worth": 302000000},
+            {"year": 5, "assets": 198000000, "debt": 318000000, "property": 546000000, "net_worth": 426000000},
+            {"year": 10, "assets": 310000000, "debt": 262000000, "property": 634000000, "net_worth": 682000000},
+            {"year": 20, "assets": 620000000, "debt": 120000000, "property": 852000000, "net_worth": 1352000000}
+          ]
+        },
+        {
+          "scenario_id": "B",
+          "label": "3년 후 매수 (자산 축적 후)",
+          "description": "1년 더 모아서 대출 비중을 줄이고 매수",
+          "monthly_savings": 1200000,
+          "monthly_investment": 500000,
+          "monthly_insurance": 150000,
+          "monthly_loan_payment": 1170000,
+          "loan_balance": 250000000,
+          "property_value": 515000000,
+          "recommended_products": [
+            {"id": "bank-003", "name": "iM 정기예금", "amount": 50000000, "detail": "매수 전 단기 운용"},
+            {"id": "sec-002", "name": "iM 밸런스드 혼합펀드", "monthly": 500000, "detail": "2~3년 중기 운용"},
+            {"id": "bank-004", "name": "iM 주택담보대출", "monthly": 1170000, "detail": "2.5억, 고정 3.8%, 30년"},
+            {"id": "life-001", "name": "iM 종신보험", "monthly": 150000}
+          ],
+          "assumptions": {
+            "investment_return": 0.05,
+            "inflation": 0.02,
+            "property_growth": 0.03,
+            "salary_growth": 0.035,
+            "mortgage_rate": 0.038,
+            "purchase_year": 3
+          },
+          "projection": [
+            {"year": 1, "assets": 135000000, "debt": 0, "net_worth": 135000000},
+            {"year": 2, "assets": 192000000, "debt": 0, "net_worth": 192000000},
+            {"year": 3, "assets": 220000000, "debt": 250000000, "property": 515000000, "net_worth": 485000000},
+            {"year": 5, "assets": 275000000, "debt": 228000000, "property": 563000000, "net_worth": 610000000},
+            {"year": 10, "assets": 425000000, "debt": 185000000, "property": 653000000, "net_worth": 893000000},
+            {"year": 20, "assets": 850000000, "debt": 72000000, "property": 878000000, "net_worth": 1656000000}
+          ]
+        },
+        {
+          "scenario_id": "C",
+          "label": "전세 유지 + 적극 투자",
+          "description": "매수 포기, 전세 유지하면서 투자에 집중",
+          "monthly_savings": 500000,
+          "monthly_investment": 2000000,
+          "monthly_insurance": 100000,
+          "monthly_loan_payment": 0,
+          "loan_balance": 0,
+          "property_value": 0,
+          "recommended_products": [
+            {"id": "bank-006", "name": "iM 전세자금대출", "detail": "필요 시 활용"},
+            {"id": "sec-001", "name": "iM 코리아그로스 주식펀드", "monthly": 800000},
+            {"id": "sec-002", "name": "iM 밸런스드 혼합펀드", "monthly": 700000},
+            {"id": "sec-004", "name": "iM 연금저축펀드", "monthly": 500000},
+            {"id": "life-003", "name": "iM 건강보험", "monthly": 100000}
+          ],
+          "assumptions": {
+            "investment_return": 0.065,
+            "inflation": 0.02,
+            "property_growth": 0.03,
+            "salary_growth": 0.035,
+            "rent_annual": 12000000
+          },
+          "projection": [
+            {"year": 1, "assets": 112000000, "debt": 0, "net_worth": 112000000},
+            {"year": 2, "assets": 148000000, "debt": 0, "net_worth": 148000000},
+            {"year": 5, "assets": 280000000, "debt": 0, "net_worth": 280000000},
+            {"year": 10, "assets": 558000000, "debt": 0, "net_worth": 558000000},
+            {"year": 20, "assets": 1380000000, "debt": 0, "net_worth": 1380000000}
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "pre_retiree",
+      "persona_name": "은퇴준비 박부장",
+      "persona_summary": "52세, 연봉 7000만원, 자녀 대학생, 아파트 6억 보유(잔여 대출 1억), 금융자산 1.5억",
+      "profile": {
+        "age": 52,
+        "annual_income": 70000000,
+        "monthly_take_home": 5000000,
+        "current_assets": 150000000,
+        "current_debt": 100000000,
+        "property_value": 600000000,
+        "family_status": "married_child_college",
+        "life_stage": "retirement",
+        "goal": "안정적 은퇴 준비, 월 300만원 연금 목표"
+      },
+      "branches": [
+        {
+          "scenario_id": "A",
+          "label": "58세 조기은퇴",
+          "description": "6년 뒤 조기은퇴, 60세부터 연금 수령",
+          "monthly_savings": 300000,
+          "monthly_investment": 750000,
+          "monthly_insurance": 120000,
+          "monthly_loan_payment": 800000,
+          "loan_balance": 100000000,
+          "property_value": 600000000,
+          "recommended_products": [
+            {"id": "sec-004", "name": "iM 연금저축펀드", "monthly": 500000, "detail": "채권형 위주"},
+            {"id": "sec-005", "name": "iM IRP", "monthly": 250000, "detail": "세액공제 한도 활용"},
+            {"id": "life-002", "name": "iM 연금보험", "monthly": 300000, "detail": "60세 종신연금"},
+            {"id": "life-003", "name": "iM 건강보험", "monthly": 120000, "detail": "3대질병+입원비"},
+            {"id": "sec-003", "name": "iM 안정형 채권펀드", "amount": 50000000, "detail": "여유자금 안전운용"}
+          ],
+          "assumptions": {
+            "investment_return": 0.04,
+            "inflation": 0.02,
+            "property_growth": 0.02,
+            "retirement_age": 58,
+            "pension_start_age": 60,
+            "monthly_pension": 1500000,
+            "monthly_living_expense_retirement": 3000000
+          },
+          "projection": [
+            {"year": 1, "age": 53, "assets": 168000000, "debt": 88000000, "property": 612000000, "net_worth": 692000000},
+            {"year": 3, "age": 55, "assets": 210000000, "debt": 62000000, "property": 637000000, "net_worth": 785000000},
+            {"year": 6, "age": 58, "assets": 280000000, "debt": 25000000, "property": 675000000, "net_worth": 930000000, "event": "조기은퇴"},
+            {"year": 8, "age": 60, "assets": 245000000, "debt": 0, "property": 702000000, "net_worth": 947000000, "event": "연금수령 시작"},
+            {"year": 13, "age": 65, "assets": 180000000, "debt": 0, "property": 756000000, "net_worth": 936000000},
+            {"year": 18, "age": 70, "assets": 95000000, "debt": 0, "property": 815000000, "net_worth": 910000000},
+            {"year": 26, "age": 78, "assets": 0, "debt": 0, "property": 920000000, "net_worth": 920000000, "event": "금융자산 소진"}
+          ]
+        },
+        {
+          "scenario_id": "B",
+          "label": "60세 정년퇴직",
+          "description": "정년까지 근무, 연금 준비 극대화",
+          "monthly_savings": 300000,
+          "monthly_investment": 750000,
+          "monthly_insurance": 120000,
+          "monthly_loan_payment": 800000,
+          "loan_balance": 100000000,
+          "property_value": 600000000,
+          "recommended_products": [
+            {"id": "sec-004", "name": "iM 연금저축펀드", "monthly": 500000},
+            {"id": "sec-005", "name": "iM IRP", "monthly": 250000},
+            {"id": "life-002", "name": "iM 연금보험", "monthly": 300000},
+            {"id": "life-003", "name": "iM 건강보험", "monthly": 120000},
+            {"id": "bank-003", "name": "iM 정기예금", "amount": 30000000}
+          ],
+          "assumptions": {
+            "investment_return": 0.04,
+            "inflation": 0.02,
+            "property_growth": 0.02,
+            "retirement_age": 60,
+            "pension_start_age": 60,
+            "monthly_pension": 1800000,
+            "monthly_living_expense_retirement": 3000000
+          },
+          "projection": [
+            {"year": 1, "age": 53, "assets": 168000000, "debt": 88000000, "property": 612000000, "net_worth": 692000000},
+            {"year": 3, "age": 55, "assets": 210000000, "debt": 62000000, "property": 637000000, "net_worth": 785000000},
+            {"year": 8, "age": 60, "assets": 350000000, "debt": 0, "property": 702000000, "net_worth": 1052000000, "event": "정년퇴직+연금수령"},
+            {"year": 13, "age": 65, "assets": 280000000, "debt": 0, "property": 756000000, "net_worth": 1036000000},
+            {"year": 18, "age": 70, "assets": 195000000, "debt": 0, "property": 815000000, "net_worth": 1010000000},
+            {"year": 28, "age": 80, "assets": 50000000, "debt": 0, "property": 950000000, "net_worth": 1000000000},
+            {"year": 33, "age": 85, "assets": 0, "debt": 0, "property": 1010000000, "net_worth": 1010000000, "event": "금융자산 소진"}
+          ]
+        },
+        {
+          "scenario_id": "C",
+          "label": "60세 퇴직 + 재취업",
+          "description": "정년 후 5년 재취업(연봉 3000만원), 연금 수령 유예로 수령액 증가",
+          "monthly_savings": 300000,
+          "monthly_investment": 750000,
+          "monthly_insurance": 120000,
+          "monthly_loan_payment": 800000,
+          "loan_balance": 100000000,
+          "property_value": 600000000,
+          "recommended_products": [
+            {"id": "sec-004", "name": "iM 연금저축펀드", "monthly": 500000},
+            {"id": "sec-005", "name": "iM IRP", "monthly": 250000},
+            {"id": "life-002", "name": "iM 연금보험", "monthly": 300000},
+            {"id": "life-003", "name": "iM 건강보험", "monthly": 120000},
+            {"id": "sec-003", "name": "iM 안정형 채권펀드", "amount": 80000000}
+          ],
+          "assumptions": {
+            "investment_return": 0.04,
+            "inflation": 0.02,
+            "property_growth": 0.02,
+            "retirement_age": 60,
+            "reemployment_income": 30000000,
+            "reemployment_years": 5,
+            "pension_start_age": 65,
+            "monthly_pension": 2200000,
+            "monthly_living_expense_retirement": 3000000
+          },
+          "projection": [
+            {"year": 1, "age": 53, "assets": 168000000, "debt": 88000000, "property": 612000000, "net_worth": 692000000},
+            {"year": 3, "age": 55, "assets": 210000000, "debt": 62000000, "property": 637000000, "net_worth": 785000000},
+            {"year": 8, "age": 60, "assets": 350000000, "debt": 0, "property": 702000000, "net_worth": 1052000000, "event": "정년퇴직+재취업"},
+            {"year": 13, "age": 65, "assets": 380000000, "debt": 0, "property": 756000000, "net_worth": 1136000000, "event": "재취업 종료+연금수령"},
+            {"year": 18, "age": 70, "assets": 330000000, "debt": 0, "property": 815000000, "net_worth": 1145000000},
+            {"year": 28, "age": 80, "assets": 180000000, "debt": 0, "property": 950000000, "net_worth": 1130000000},
+            {"year": 38, "age": 90, "assets": 20000000, "debt": 0, "property": 1100000000, "net_worth": 1120000000, "event": "금융자산 거의 소진"}
+          ]
+        }
+      ]
+    }
+  ]
+}

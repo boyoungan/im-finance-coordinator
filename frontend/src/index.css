@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family:
+    "Pretendard",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  background-color: #f0f4f8;
+}
+
+/* 스크롤바 스타일 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #c4d4e4;
+  border-radius: 3px;
+}
+
+/* tool pill 등장 애니메이션 */
+@keyframes tool-slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.tool-pill-enter {
+  animation: tool-slide-in 0.3s ease-out both;
+}
+
+/* SSE 텍스트 타이핑 애니메이션 */
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+.typing-cursor::after {
+  content: "▌";
+  animation: blink 0.7s step-end infinite;
+  color: #2e86de;
+}
