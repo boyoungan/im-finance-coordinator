@@ -2,7 +2,7 @@ import type { ToolCallEvent } from "../types";
 
 const TOOL_LABELS: Record<string, string> = {
   search_bank_products: "iM뱅크 상품 검색",
-  search_insurance_products: "iM라이프생명 보험 검색",
+  search_insurance_products: "iM라이프 보험 검색",
   search_securities_products: "iM증권 펀드/연금 검색",
   search_capital_products: "iM캐피탈 상품 검색",
   check_compliance: "적합성 검사",

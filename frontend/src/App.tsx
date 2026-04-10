@@ -141,10 +141,9 @@ export default function App() {
         </div>
         <div className="flex items-center gap-4 text-xs text-blue-200">
           <span>iM뱅크</span>
-          <span>iM라이프생명</span>
+          <span>iM라이프</span>
           <span>iM증권</span>
           <span>iM캐피탈</span>
-          <span>iM저축은행</span>
           <span>iM자산운용</span>
         </div>
       </header>

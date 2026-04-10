@@ -107,7 +107,7 @@ python-dotenv==1.1.0
 - 대상 상품: 청년도약적금, 자유적금, 정기예금, 주택담보대출, 직장인 신용대출, 전세자금대출 (6종)
 - 특이사항: 예적금은 `interest_rate` 단일값, 대출은 `interest_rate_min/max` 범위값으로 금리 필터 로직이 분기됨
 
-#### `app/tools/insurance.py` — iM라이프생명
+#### `app/tools/insurance.py` — iM라이프
 
 - 함수: `search_insurance_products(category, life_stage, age, max_premium)`
 - 대상 상품: 종신보험, 연금보험, 건강보험, 자녀보험, 변액연금보험 (5종)

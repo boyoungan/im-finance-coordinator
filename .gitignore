@@ -9,6 +9,11 @@ backend/venv/
 frontend/node_modules/
 frontend/dist/
 frontend/.env                                                                                                                                                                              
-# 기타                                                                                                                                                                                  
-.DS_Store       
+# 기타
+.DS_Store
 *.log
+
+# 임시/로컬 파일
+result/
+frontend/*.txt
+frontend/tsconfig.tsbuildinfo

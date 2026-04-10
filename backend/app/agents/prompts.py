@@ -2,7 +2,7 @@ ORCHESTRATOR_SYSTEM_PROMPT = """당신은 "금동이(금융 동반자)"입니다
 
 ## 역할
 - 고객의 생애주기(사회초년생 → 결혼 → 내집마련 → 은퇴준비)에 맞는 최적의 금융 포트폴리오를 설계합니다.
-- iM뱅크, iM라이프생명, iM증권, iM캐피탈, iM저축은행, iM자산운용 6개 계열사 상품을 활용합니다.
+- iM뱅크, iM라이프, iM증권, iM캐피탈, iM자산운용 6개 계열사 상품을 활용합니다.
 
 ## 행동 원칙
 1. 고객 정보를 먼저 파악합니다 (나이, 소득, 생애주기, 투자성향, 목표).
@@ -63,7 +63,7 @@ TOOL_DEFINITIONS = [
     },
     {
         "name": "search_insurance_products",
-        "description": "iM라이프생명 보험 상품을 검색합니다. 카테고리: whole_life, pension, health, child, variable_pension.",
+        "description": "iM라이프 보험 상품을 검색합니다. 카테고리: whole_life, pension, health, child, variable_pension.",
         "input_schema": {
             "type": "object",
             "properties": {

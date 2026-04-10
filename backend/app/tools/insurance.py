@@ -21,7 +21,7 @@ def search_insurance_products(
     age: int | None = None,
     max_premium: int | None = None,
 ) -> list[Product]:
-    """iM라이프생명 보험 상품 검색"""
+    """iM라이프 보험 상품 검색"""
     raw, products = _load()
     affiliate = raw["affiliate"]
     affiliate_kr = raw["affiliate_kr"]

@@ -245,10 +245,10 @@ export default function Chat({
             className={`flex ${msg.role === "user" ? "justify-end" : "justify-start"}`}
           >
             <div
-              className={`max-w-[85%] rounded-2xl px-4 py-3 ${
+              className={`rounded-2xl px-4 py-3 ${
                 msg.role === "user"
-                  ? "bg-im-primary text-white rounded-br-md"
-                  : "bg-white text-gray-800 shadow-sm rounded-bl-md"
+                  ? "max-w-[85%] bg-im-primary text-white rounded-br-md"
+                  : "w-full bg-white text-gray-800 shadow-sm rounded-bl-md"
               }`}
             >
               {msg.role === "assistant" && msg.toolCalls && msg.toolCalls.length > 0 && (
